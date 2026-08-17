@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Meeting data
+data/audio/
+data/transcripts/
+data/analyses/
+
+# Local AI models
+models/*.gguf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
